@@ -1,0 +1,9 @@
+System A: rules learned by RIPPER
+Attributes used (13): age, workclass, education, education_num, marital_status, occupation, relationship, race, sex, capital_gain, capital_loss, hours_per_week, native_country
+A person is predicted to earn >50K if ANY rule below is true.
+Within a rule, ^ means AND. Everyone else is predicted <=50K.
+
+Rule  1: [marital_status=Married-civ-spouse^education_num=>13.0]
+Rule  2: [marital_status=Married-civ-spouse^education_num=11.0-13.0]
+Rule  3: [marital_status=Married-civ-spouse^education=Some-college^occupation=Exec-managerial]
+Rule  4: [marital_status=Married-civ-spouse^occupation=Prof-specialty]

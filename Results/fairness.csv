@@ -1,0 +1,5 @@
+System,Attribute,Demographic parity difference,Demographic parity ratio,Equal opportunity difference
+System A,Sex (Female vs Male),0.17050282885146256,0.2764148036989583,0.12766222393840926
+System A,Race (Non-White vs White),0.06846163210648053,0.6387520877050233,0.02825315513836818
+System B,Sex (Female vs Male),0.04291522797253667,0.4091440729479925,0.04272867636096514
+System B,Race (Non-White vs White),0.02863472201215171,0.5426202653970349,0.026228429156054167

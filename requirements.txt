@@ -1,0 +1,4 @@
+pandas>=2.0
+tabulate
+wittgenstein
+scikit-learn
